@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+*:focus {
+    outline: 2px solid violet;
+}
+
+html,
+body {
+    scroll-behavior: smooth;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+        'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+        sans-serif;
+    background-color: #160f28;
+    color: white;
+    /*background: #2b1b0a;*/
+}
+
+
+code {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+        monospace;
+}
+
+#box {
+    height: 80px;
+    width: 80px;
+    background-color: pink;
+}
+
+#oos {
+    position: absolute;
+    top: 200vh;
+    bottom: 5vh;
+    height: 80px;
+    width: 80px;
+    border: 1px solid black;
+}
+
+.active-nav {
+    opacity: 100 !important;
+    transform: scale(1) !important;
+}
+
+#dev {
+    filter: drop-shadow(4px 4px 2px #452259);
+}
