@@ -69,7 +69,7 @@ export const projects = [
     },
     {
         'title': 'All-Star Cleaning',
-        'href': 'https://all-star-cleaning-768713799081.us-east1.run.app',
+        'href': 'https://cleaning-352945529030.us-east1.run.app/',
         'deployed': true,
         'domain': false,
         'image': AllStarCleaning,
