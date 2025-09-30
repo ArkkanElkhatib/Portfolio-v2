@@ -1,5 +1,5 @@
 import Arkscale from './images/arkscale.jpg'
-import AllStarCleaning from './images/all-star-cleaning.jpg'
+import AllStarCleaning from './images/AllStarCleaning.png'
 import OctopathTeamBuilder from './images/OctopathTeamBuilder.png'
 
 export const experience = [
@@ -69,13 +69,13 @@ export const projects = [
     },
     {
         'title': 'All-Star Cleaning',
-        'href': 'https://cleaning-352945529030.us-east1.run.app/',
+        'href': '/cleaning',
         'deployed': true,
         'domain': false,
         'image': AllStarCleaning,
         'desc': "A website developed for a local cleaning business in Ottawa to help manage their bookings. While still in development, it takes advantage of Next.js' SSG to allow for better search engine optimization than native React would allow while incorporating Calendly for a more client-friendly booking system and calender management.",
         'tech': [
-            'React', 'Next.js', 'Tailwind', 'Docker', 'GCP'
+            'React', 'Next.js', 'Tailwind', 'Docker', 'AWS'
         ]
     },
     {
